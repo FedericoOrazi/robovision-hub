@@ -7,7 +7,7 @@ Next to each unit: the guide chapter to read first.
 
 ## Phase 1 — RoboVision Hub (16 units)
 
-- [ ] U1 — Repo, compose e CI. PostgreSQL parte con `docker compose up`, GitHub Actions compila. *Cap. 4*
+- [x] U1 — Repo, compose e CI. PostgreSQL parte con `docker compose up`, GitHub Actions compila. *Cap. 4*
 - [ ] U2 — API .NET. Endpoint per robot e telemetria, salvati con EF Core. *Cap. 1*
 - [ ] U3 — Primo test. Una `[Theory]` sulla regola della batteria. *Cap. 1*
 - [ ] U4 — Simulatore. Script Python che invia telemetria ogni 5 secondi. *Cap. 5*

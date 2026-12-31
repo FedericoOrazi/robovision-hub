@@ -1,5 +1,7 @@
 # RoboVision Hub
 
+[![CI](https://github.com/FedericoOrazi/robovision-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/FedericoOrazi/robovision-hub/actions/workflows/ci.yml)
+
 A small, modern SCADA-style platform: a .NET backend at the core, Python services for computer vision and AI diagnosis, and a React dashboard.
 
 > Work in progress — see [ROADMAP.md](ROADMAP.md).

@@ -27,6 +27,7 @@ venv/
 *.pt
 *.onnx
 data/
+!backend/**/Data/
 
 # Node / frontend
 node_modules/
